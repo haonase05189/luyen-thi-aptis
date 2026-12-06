@@ -428,7 +428,8 @@ const DRAFT_KEY='nentang-content-draft';
 let PUBLISHED={},DRAFT=null;
 try{const r=localStorage.getItem(DRAFT_KEY);if(r)DRAFT=JSON.parse(r);}catch(e){}
 function persistDraft(){try{if(DRAFT)localStorage.setItem(DRAFT_KEY,JSON.stringify(DRAFT));else localStorage.removeItem(DRAFT_KEY);}catch(e){toast('Trình duyệt không lưu được bản nháp. Hãy xuất file ngay.');}}
-function mergedDocs(){const out=Object.assign({},PUBLISHED);if(DRAFT)Object.keys(DRAFT).forEach(id=>{const d=DRAFT[id],p=PUBLISHED[id];if(d===null){delete out[id];return;}if(!p||(+d.updatedAt||0)>=(+p.updatedAt||0))out[id]=d;});return out;}
+let REMOVED=[];
+function mergedDocs(){const out=Object.assign({},PUBLISHED);if(DRAFT)Object.keys(DRAFT).forEach(id=>{const d=DRAFT[id],p=PUBLISHED[id];if(!p&&REMOVED.includes(id))return;if(d===null){delete out[id];return;}if(!p||(+d.updatedAt||0)>=(+p.updatedAt||0))out[id]=d;});return out;}
 function applyRaw(){RAW=Object.assign({},mergedDocs(),SHEET_DOCS);rebuild();}
 const store={
   _ensure(){if(!DRAFT)DRAFT=JSON.parse(JSON.stringify(PUBLISHED));},
@@ -512,7 +513,7 @@ function sheetPanel(){if(!SHEET_ID)return `<section class="panel"><div class="h2
 
 async function initData(){
   DB=store;
-  try{const r=await fetch('content.json',{cache:'no-cache'});if(!r.ok)throw new Error('http');const j=await r.json();PUBLISHED=j.items||{};}
+  try{const r=await fetch('content.json',{cache:'no-cache'});if(!r.ok)throw new Error('http');const j=await r.json();PUBLISHED=j.items||{};REMOVED=j.removed||[];}
   catch(e){if(!DRAFT){loadState='error';applyRaw();return render();}}
   loadState='ready';applyRaw();safeRender();
   await loadSheets();applyRaw();safeRender();
