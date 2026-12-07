@@ -384,7 +384,7 @@
   },
   "w1": {
    "audio": "",
-   "body": "CÂU HỎI: What’s your favourite season?\nSỐ TỪ: 1-5\nBÀI MẪU: Summer.\n\nCÂU HỎI: Where do you usually go on holiday?\nSỐ TỪ: 1-5\nBÀI MẪU: To the beach.\n\nCÂU HỎI: Who do you usually travel with?\nSỐ TỪ: 1-5\nBÀI MẪU: My family.\n\nCÂU HỎI: How do you get to work or school?\nSỐ TỪ: 1-5\nBÀI MẪU: By motorbike.\n\nCÂU HỎI: What food do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: Vietnamese street food.",
+   "body": "CÂU HỎI: What’s your favourite season?\nSỐ TỪ: 1-5\nBÀI MẪU: Summer.\n\nCÂU HỎI: Where do you usually go on holiday?\nSỐ TỪ: 1-5\nBÀI MẪU: To the beach.\n\nCÂU HỎI: Who do you usually travel with?\nSỐ TỪ: 1-5\nBÀI MẪU: My family.\n\nCÂU HỎI: How do you get to work or school?\nSỐ TỪ: 1-5\nBÀI MẪU: By motorbike.\n\nCÂU HỎI: What food do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: Vietnamese street food.\n\nCÂU HỎI: Where do you live?\nSỐ TỪ: 1-5\nBÀI MẪU: A quiet area of Hanoi.\n\nCÂU HỎI: What did you do last weekend?\nSỐ TỪ: 1-5\nBÀI MẪU: I visited a park.",
    "instr": "Bạn vừa tham gia **câu lạc bộ du lịch**. Trả lời mỗi tin nhắn bằng 1–5 từ. Nên làm xong trong khoảng 3 phút.",
    "intro": "",
    "kind": "writing",
@@ -393,7 +393,7 @@
    "part": "Part 1 · Word-level writing",
    "skill": "writing",
    "title": "Trả lời 5 tin nhắn ngắn",
-   "updatedAt": 1793630000000,
+   "updatedAt": 1796687772651,
    "group": "Travel Club (mẫu)"
   },
   "w2": {
@@ -1382,13 +1382,13 @@
    "title": "Viết 2 email",
    "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
    "mins": 30,
-   "intro": "",
+   "intro": "Email từ câu lạc bộ: \"Dear member, The cost of maintaining old buildings is very high and these buildings take up a lot of space. The government has a proposal that we knock down old buildings and build more modern blocks.\"",
    "audio": "",
    "body": "CÂU HỎI: Write to a friend about the plan to knock down old buildings\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Miha,\nI'm really worried about the plan to knock down the old buildings.\nI think it would be great to keep them because they are beautiful and historic.\nI'm considering suggesting repairing them instead of destroying them.\nWhat do you think?\nTalk soon,\nAnh Hao\n\nCÂU HỎI: Write to the club manager about the plan to knock down old buildings\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the plan to knock down the old buildings in our area. I am rather concerned about this proposal, as these buildings have great historical and cultural value.\nI would like to suggest upgrading the old buildings instead of destroying them. I believe this is the best option because modern technology can repair them safely while keeping their original character. However, new apartment blocks might also increase housing prices, which would be very difficult for students and young families.\nIf repairing every building is not possible, we could at least protect the most important ones and build new blocks only in empty areas. I also suggest holding a public meeting so that local residents can share their opinions before any decision is made.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Anh Hao",
    "skill": "writing",
    "kind": "writing",
    "order": 1076,
-   "updatedAt": 1793666089278
+   "updatedAt": 1796687772651
   },
   "wc-book-club-p1": {
    "group": "Book Club",
@@ -1438,13 +1438,13 @@
    "title": "Viết 2 email",
    "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
    "mins": 30,
-   "intro": "",
+   "intro": "Phiên bản 1 – Email từ câu lạc bộ: \"From next month, the Book Club will stop offering one free book every month. Because of delivery problems, members may also have to wait four to six weeks for their orders.\"\n\nPhiên bản 2 – Email từ câu lạc bộ: \"The local authorities plan to close the library next year because many people prefer reading online books. The club wants members to give their opinions and suggestions.\"",
    "audio": "",
    "body": "CÂU HỎI: Write to a friend about the club stopping free monthly books & delivery delays\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Sam,\nI'm quite disappointed that the club will stop sending free monthly books.\nI think waiting four to six weeks for delivery is also far too long.\nI'm considering suggesting free e-books instead.\nWhat do you think?\nTalk soon,\nAnh Hao\n\nCÂU HỎI: Write to the club manager about stopping free books & delivery delays\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the recent changes to our book club. I am rather disappointed about the decision to stop the free monthly books, as many members joined partly for this benefit.\nI would like to suggest replacing the printed book with a free monthly e-book. I believe this would save the club money because e-books cost much less and need no delivery. However, waiting four to six weeks for printed orders is simply too long for most readers.\nIf free e-books are unavailable, we could offer members a discount on every book they order instead. I also suggest working with a faster delivery company and providing online order tracking, so that members can plan their reading more easily.\nI look forward to hearing from you.\nYours faithfully,\nAnh Hao\n\nCÂU HỎI: Write to a friend about the local library possibly closing down\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Miha,\nI'm really worried about the news that our local library might close.\nI think it would be great to keep it open because many students and older people still use it.\nI'm considering suggesting community events to attract more readers.\nWhat do you think?\nTalk soon,\nAnh Hao\n\nCÂU HỎI: Write to the club manager about the local library possibly closing down\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the possible closure of our local library. I am very concerned about this plan, as the library is still an important place for our community.\nI would like to suggest organising more community events instead of closing it. I believe this would bring visitors back because weekend book clubs and storytelling sessions are popular with families. However, I understand that the library is expensive to run and fewer young people visit it nowadays.\nIf the library cannot stay open every day, we could reduce its opening hours rather than close it completely. I also suggest offering a free digital lending service, so that modern readers can borrow e-books while older residents can still enjoy a quiet place to read.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Anh Hao",
    "skill": "writing",
    "kind": "writing",
    "order": 1080,
-   "updatedAt": 1793666089282
+   "updatedAt": 1796687772651
   },
   "wc-car-club-p2": {
    "group": "Car Club",
@@ -1496,11 +1496,11 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "body": "CÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily today, so I prefer staying indoors.\n\nCÂU HỎI: What do you usually do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually chat with my friends and watch movies in the evening.\n\nCÂU HỎI: Where would you like to live?\nSỐ TỪ: 1-5\nBÀI MẪU: I would like to live in Hanoi because it offers many job opportunities.\n\nCÂU HỎI: Which season of the year do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: Summer is my favorite season because I enjoy outdoor activities.\n\nCÂU HỎI: Where do you like to go in the summer?\nSỐ TỪ: 1-5\nBÀI MẪU: I'm into going to famous beaches to relax with my friends or family.",
+   "body": "CÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: Raining heavily.\n\nCÂU HỎI: What do you usually do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: I chat with friends.\n\nCÂU HỎI: Where would you like to live?\nSỐ TỪ: 1-5\nBÀI MẪU: In Hanoi.\n\nCÂU HỎI: Which season of the year do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: Summer.\n\nCÂU HỎI: Where do you like to go in the summer?\nSỐ TỪ: 1-5\nBÀI MẪU: To famous beaches.",
    "skill": "writing",
    "kind": "writing",
    "order": 1045,
-   "updatedAt": 1793666089274
+   "updatedAt": 1796687772651
   },
   "wc-community-club-p2": {
    "group": "Community Club",
@@ -1536,13 +1536,13 @@
    "title": "Viết 2 email",
    "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
    "mins": 30,
-   "intro": "",
+   "intro": "Phiên bản 1 – Email từ câu lạc bộ: \"Dear Member, Our club needs support with several tasks this year. First, we need more members who can actively participate in our ongoing projects. Second, we are looking for creative ideas to develop new activities. Could you share some suggestions with us to help support our projects this year?\"\n\nPhiên bản 2 – Email từ câu lạc bộ: \"Dear Member, The Community Club is running two community projects. The first is to provide local sports facilities for children and young people. The second is to build parks with large gardens for the elderly. Which project do you think the club should do and why?\"",
    "audio": "",
    "body": "CÂU HỎI: Write to a friend: sports facilities vs parks for the elderly - which project should the club choose?\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Chloe,\nI'm really excited about the club's two new community projects.\nI think it would be great to choose the sports facilities, because they help young people stay active.\nI'm considering sending my opinion to the manager soon.\nWhat do you think?\nTalk soon,\nVan\n\nCÂU HỎI: Write to a friend about supporting the club's projects this year\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm really excited about the Community Club's new projects this year.\nI think it would be great to support them because they are meaningful for our area.\nI'm considering sending the manager some ideas, such as a recruitment event.\nWhat do you think?\nHugs,\nAnh\n\nCÂU HỎI: Write to the club manager with suggestions to support projects\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about how members can support the club's projects this year. I am very pleased that the club is planning so many meaningful activities for the community.\nI would like to suggest organising a membership recruitment event. I believe this would attract more volunteers because local people often want to help but do not know how to join. However, the club may not have enough money to hire a large venue or invite performers.\nIf a large venue is unavailable, we could hold the event in a local park and invite members who can sing or play music. I also suggest creating an online voting system, so that members can share creative ideas for new activities and choose the best ones together.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Quoc Anh\n\nCÂU HỎI: Write to the club manager: which community project should be prioritized?\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the two community projects mentioned in the recent announcement. I am very pleased that the club wants to improve our neighbourhood for different age groups.\nI would like to suggest prioritising the sports facilities for children and young people. I believe this project would bring long-term benefits because it encourages teenagers to exercise and spend less time on their phones. However, I understand that parks for elderly people are also important and meaningful.\nIf the club cannot fund both projects this year, we could build the sports facilities first and design part of the area as a quiet garden for older residents. I also suggest asking local businesses to sponsor the projects, so that the second one can start next year.\nI look forward to hearing from you.\nYours faithfully,\nThao Van Truong",
    "skill": "writing",
    "kind": "writing",
    "order": 1048,
-   "updatedAt": 1793666089282
+   "updatedAt": 1796687772651
   },
   "wc-english-club-p1": {
    "group": "English Club",
@@ -1552,11 +1552,11 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "body": "CÂU HỎI: How is the weather today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily today, so I prefer staying at home.\n\nCÂU HỎI: What is your favorite season of the year?\nSỐ TỪ: 1-5\nBÀI MẪU: I'm into summer because I have more free time to travel and relax.\n\nCÂU HỎI: What do you like to do every morning?\nSỐ TỪ: 1-5\nBÀI MẪU: I am keen on doing housework because I want to help my family.\n\nCÂU HỎI: What do you like to do in free time?\nSỐ TỪ: 1-5\nBÀI MẪU: I love to play soccer with my friends because it helps me stay healthy and reduce stress.\n\nCÂU HỎI: What did you do last night?\nSỐ TỪ: 1-5\nBÀI MẪU: I read a book because I wanted to relax after working or studying.",
+   "body": "CÂU HỎI: How is the weather today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily.\n\nCÂU HỎI: What is your favorite season of the year?\nSỐ TỪ: 1-5\nBÀI MẪU: Summer.\n\nCÂU HỎI: What do you like to do every morning?\nSỐ TỪ: 1-5\nBÀI MẪU: Doing housework.\n\nCÂU HỎI: What do you like to do in free time?\nSỐ TỪ: 1-5\nBÀI MẪU: Playing soccer with friends.\n\nCÂU HỎI: What did you do last night?\nSỐ TỪ: 1-5\nBÀI MẪU: I read a book.",
    "skill": "writing",
    "kind": "writing",
    "order": 1033,
-   "updatedAt": 1793666089274
+   "updatedAt": 1796687772651
   },
   "wc-english-club-p2": {
    "group": "English Club",
@@ -1592,13 +1592,13 @@
    "title": "Viết 2 email",
    "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
    "mins": 30,
-   "intro": "",
+   "intro": "Phiên bản 1 – Email từ câu lạc bộ: \"Nowadays more and more new words and phrases are added to the language, so many people have strong reactions to this issue. Some people gladly accept, others argue that there should be rules for language. Write to your friend and the club manager to express your views and explain why so many people react like this.\"\n\nPhiên bản 2 – Email từ câu lạc bộ: \"Dear Members, We are sorry to inform you that the Talk show has been canceled as the guests are unexpectedly busy. We do not have any back-up plan, so there will be no meeting this week. We will inform you of the reopening of the Talk show as soon as we can. We are sorry for the inconvenience.\"",
    "audio": "",
    "body": "CÂU HỎI: Write to a friend about new words being added to the language\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm really excited about the club's discussion on new words in English.\nI think it would be great to learn modern expressions, but we should use them carefully.\nI'm considering sending the manager my opinion about this topic.\nWhat do you think?\nHugs,\nAnh\n\nCÂU HỎI: Write to the club manager about new words in modern language\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the increasing number of new words in modern English. I am very pleased that the club has chosen this interesting topic for discussion.\nI would like to suggest organising a session where members learn and discuss new words together. I believe this would be useful because language is always changing, and modern expressions help us communicate naturally. However, using too many new words may make communication difficult, especially for older people.\nIf a full session is not possible, we could share a list of new words with clear examples in the club newsletter every month. I also suggest inviting a teacher to explain when these words are appropriate, so that members can use them correctly in different situations.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Anh Hao\n\nCÂU HỎI: Write to a friend about the talk show being canceled\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm quite disappointed that the club's talk show has been cancelled.\nI think it would be great to have another activity on that day instead.\nI'm considering suggesting English games or a music competition.\nWhat do you think?\nHugs,\nAnh\n\nCÂU HỎI: Write to the club president about the canceled talk show\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the cancellation of the talk show. I am rather disappointed about this news, as many members were really looking forward to the event.\nI would like to suggest organising another activity on the same day instead of cancelling the meeting completely. I believe English board games or a music competition would be a good choice because they help members practise English in a relaxed way. However, there may not be enough time to prepare a large event.\nIf a new activity cannot be prepared in time, we could move the talk show to a later date when the guest is available. I also suggest sending all members an email as soon as possible, so that everyone knows about the new plan.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Quoc Anh",
    "skill": "writing",
    "kind": "writing",
    "order": 1036,
-   "updatedAt": 1793666089282
+   "updatedAt": 1796687772651
   },
   "wc-fashion-club-p1": {
    "group": "Fashion Club",
@@ -1608,11 +1608,11 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "body": "CÂU HỎI: What are you wearing today?\nSỐ TỪ: 1-5\nBÀI MẪU: I am wearing a suit.\n\nCÂU HỎI: How many people are in your family?\nSỐ TỪ: 1-5\nBÀI MẪU: There are four people in my family.\n\nCÂU HỎI: What did you do yesterday?\nSỐ TỪ: 1-5\nBÀI MẪU: I studied at the university.\n\nCÂU HỎI: How do you go to school?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually take the bus.\n\nCÂU HỎI: What's your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: I enjoy listening to music.",
+   "body": "CÂU HỎI: What are you wearing today?\nSỐ TỪ: 1-5\nBÀI MẪU: I am wearing a suit.\n\nCÂU HỎI: How many people are in your family?\nSỐ TỪ: 1-5\nBÀI MẪU: Four people.\n\nCÂU HỎI: What did you do yesterday?\nSỐ TỪ: 1-5\nBÀI MẪU: I studied at the university.\n\nCÂU HỎI: How do you go to school?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually take the bus.\n\nCÂU HỎI: What's your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: I enjoy listening to music.",
    "skill": "writing",
    "kind": "writing",
    "order": 1063,
-   "updatedAt": 1793666089274
+   "updatedAt": 1796687772651
   },
   "wc-fashion-club-p2": {
    "group": "Fashion Club",
@@ -1790,11 +1790,11 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "body": "CÂU HỎI: Where are you from?\nSỐ TỪ: 1-5\nBÀI MẪU: I come from Vietnam.\n\nCÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily today. / It is quite hot and sunny today.\n\nCÂU HỎI: What do you do in your free time?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually listen to music.\n\nCÂU HỎI: What is your first language?\nSỐ TỪ: 1-5\nBÀI MẪU: My mother tongue is Vietnamese.\n\nCÂU HỎI: Who do you usually go to the movies with?\nSỐ TỪ: 1-5\nBÀI MẪU: I normally go with my girlfriend.\n\nCÂU HỎI: What food do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: I am really fond of Thai food because it is spicy and flavorful.\n\nCÂU HỎI: How often do you go for a walk?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually go for a walk in the park every evening after work.\n\nCÂU HỎI: What do you do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: In the evening, I often read books or listen to music to relax.\n\nCÂU HỎI: Where are you going to tomorrow?\nSỐ TỪ: 1-5\nBÀI MẪU: Tomorrow, I am going to attend a training workshop with my colleagues.",
+   "body": "CÂU HỎI: Where are you from?\nSỐ TỪ: 1-5\nBÀI MẪU: I come from Vietnam.\n\nCÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily.\n\nCÂU HỎI: What do you do in your free time?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually listen to music.\n\nCÂU HỎI: What is your first language?\nSỐ TỪ: 1-5\nBÀI MẪU: My mother tongue is Vietnamese.\n\nCÂU HỎI: Who do you usually go to the movies with?\nSỐ TỪ: 1-5\nBÀI MẪU: With my friends.\n\nCÂU HỎI: What food do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: Thai food.\n\nCÂU HỎI: How often do you go for a walk?\nSỐ TỪ: 1-5\nBÀI MẪU: Every evening.\n\nCÂU HỎI: What do you do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: I read books.\n\nCÂU HỎI: Where are you going to tomorrow?\nSỐ TỪ: 1-5\nBÀI MẪU: To a professional seminar.",
    "skill": "writing",
    "kind": "writing",
    "order": 1049,
-   "updatedAt": 1793666089274
+   "updatedAt": 1796687772651
   },
   "wc-language-club-p2": {
    "group": "Language Club",
@@ -1830,13 +1830,13 @@
    "title": "Viết 2 email",
    "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
    "mins": 30,
-   "intro": "",
+   "intro": "Phiên bản 1 – Tình huống: \"You are taking an English course at the American Dream Center. After studying for 2 months, you find the course effective and useful (email cho bạn). You have registered for an English course at A Level Speaking Center but you can't arrange the time to attend it (email cho quản lý).\"\n\nPhiên bản 2 – Email từ câu lạc bộ: \"Dear members, The club will have a lecture soon. The club needs a guest speaker and a theme about learning languages. Write an email expressing your desire to be a speaker and give the topic of the talk.\"\n\nPhiên bản 3 – Email từ câu lạc bộ: \"Dear members, We're planning to add a new feature to our language club website and encourage everyone to learn a new language. Please share your suggestions on what features we should add to the website and tell us why learning a new language is important.\"",
    "audio": "",
    "body": "CÂU HỎI: Write to a friend about new features for the club website\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm really excited about the new features planned for the club website.\nI think it would be great to add online chat rooms and vocabulary games.\nI'm considering sending these ideas to the manager this week.\nWhat do you think?\nTalk soon,\nAnh\n\nCÂU HỎI: Write to a friend recommending the English course you're taking\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm really pleased with the English course I'm taking at American Dream Center.\nI think it would be great for you too, because my speaking has improved a lot.\nI'm considering asking if we could join a class together.\nWhat do you think?\nHugs,\nAnh\n\nCÂU HỎI: Write to the club manager explaining why you can't continue the course\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about my English course at A Level Speaking Center. I am very pleased with the lessons, but I am sorry to say that I cannot continue for the next few weeks.\nI would like to suggest pausing my course temporarily. I believe this is the best solution because I have just started a new full-time job and my schedule is very busy at the moment. However, I do not want to lose my place, as the teachers have been very supportive.\nIf pausing the course is not possible, we could move me to an evening or weekend class that fits my working hours. I also suggest sending me the lesson materials online, so that I can keep studying at home until I return.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Quoc Anh\n\nCÂU HỎI: Write to a friend about applying to be a guest speaker\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm really excited that the club is looking for a guest speaker.\nI think it would be great to talk about practical ways to improve English.\nI'm considering applying for the role this week.\nDo you think it's a good idea?\nTalk soon,\nAnh\n\nCÂU HỎI: Write to the club expressing your desire to be a guest speaker\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the club's search for a speaker for the upcoming lecture. I am very excited about this event, and I would like to apply to be the speaker.\nI would like to suggest a talk on how to use English effectively in daily life and at work. I believe I am suitable for this role because I have given similar presentations many times and I enjoy sharing practical tips. However, I understand that other members may also want to apply.\nIf the main lecture is unavailable, we could organise a shorter workshop where I share my ideas with a smaller group. I also suggest including a question-and-answer session at the end, so that members can ask about their own learning problems.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Quoc Anh\n\nCÂU HỎI: Write to the club manager about new website features\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the new features planned for the club website. I am very pleased that the club wants to make the website more useful for its members.\nI would like to suggest adding online discussion rooms where members can practise speaking together. I believe this would be very effective because learners need regular practice with real people to become confident. However, discussion rooms need someone to manage them, which may take a lot of time.\nIf a full-time moderator is unavailable, we could ask experienced members to take turns managing the rooms each week. I also suggest adding vocabulary quizzes and daily reminders, so that members are encouraged to study a little every day.\nI look forward to hearing from you.\nYours faithfully,\nThao Van Truong",
    "skill": "writing",
    "kind": "writing",
    "order": 1052,
-   "updatedAt": 1793666089286
+   "updatedAt": 1796687772651
   },
   "wc-music-club-p1": {
    "group": "Music Club",
@@ -1846,11 +1846,11 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "body": "CÂU HỎI: How many people in your family?\nSỐ TỪ: 1-5\nBÀI MẪU: I have four people in my family.\n\nCÂU HỎI: What is your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: My hobby is gardening and reading.\n\nCÂU HỎI: What did you do last night?\nSỐ TỪ: 1-5\nBÀI MẪU: Last night, I watched a movie and relaxed at home.\n\nCÂU HỎI: How do you go to work?\nSỐ TỪ: 1-5\nBÀI MẪU: I go to work by driving my motorbike.\n\nCÂU HỎI: What kind of music do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: I like listening to classical music and rap.",
+   "body": "CÂU HỎI: How many people in your family?\nSỐ TỪ: 1-5\nBÀI MẪU: Four people.\n\nCÂU HỎI: What is your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: Gardening and reading.\n\nCÂU HỎI: What did you do last night?\nSỐ TỪ: 1-5\nBÀI MẪU: I watched a movie.\n\nCÂU HỎI: How do you go to work?\nSỐ TỪ: 1-5\nBÀI MẪU: By motorbike.\n\nCÂU HỎI: What kind of music do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: Classical music and rap.",
    "skill": "writing",
    "kind": "writing",
    "order": 1025,
-   "updatedAt": 1793666089274
+   "updatedAt": 1796687772651
   },
   "wc-music-club-p2": {
    "group": "Music Club",
@@ -1893,20 +1893,6 @@
    "kind": "writing",
    "order": 1028,
    "updatedAt": 1793666089278
-  },
-  "wc-photography-club-p1": {
-   "group": "Photography Club",
-   "part": "Part 1 · Word-level writing",
-   "title": "Trả lời tin nhắn ngắn",
-   "instr": "Trả lời mỗi tin nhắn bằng 1–5 từ. Nên xong trong khoảng 3 phút.",
-   "mins": 3,
-   "intro": "",
-   "audio": "",
-   "body": "CÂU HỎI: Where are you from?\nSỐ TỪ: 1-5\nBÀI MẪU: I come from Vietnam.\n\nCÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily today.\n\nCÂU HỎI: What do you do in your free time?\nSỐ TỪ: 1-5\nBÀI MẪU: I often chat with my friends.\n\nCÂU HỎI: What is your first language?\nSỐ TỪ: 1-5\nBÀI MẪU: Vietnamese is my first language.\n\nCÂU HỎI: Who do you usually go to the movies with?\nSỐ TỪ: 1-5\nBÀI MẪU: I normally go with my girlfriend.",
-   "skill": "writing",
-   "kind": "writing",
-   "order": 1053,
-   "updatedAt": 1793666089274
   },
   "wc-photography-club-p2": {
    "group": "Photography Club",
@@ -1958,11 +1944,11 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "body": "CÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: The weather today is sunny and warm, which makes me feel relaxed.\nMẫu 2: It is sunny today.\n\nCÂU HỎI: How are you?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: I am doing well today, thank you for asking.\nMẫu 2: I am fine, thank you.\n\nCÂU HỎI: What's your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: I enjoy reading books and hiking in nature in my free time.\nMẫu 2: I enjoy listening to music.\n\nCÂU HỎI: How do you get to work?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: I get to work by driving my bike because it is more convenient for me.\nMẫu 2: I usually walk to work.\n\nCÂU HỎI: What do you like to do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: In the evening, I usually relax by reading a good book or listening to music.\nMẫu 2: I like listening to music.",
+   "body": "CÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is sunny today.\n\nCÂU HỎI: How are you?\nSỐ TỪ: 1-5\nBÀI MẪU: I am fine, thanks.\n\nCÂU HỎI: What's your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: Listening to music.\n\nCÂU HỎI: How do you get to work?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually walk.\n\nCÂU HỎI: What do you like to do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: Listening to music.",
    "skill": "writing",
    "kind": "writing",
    "order": 1037,
-   "updatedAt": 1793666089274
+   "updatedAt": 1796687772651
   },
   "wc-social-club-p2": {
    "group": "Social Club",
@@ -2005,20 +1991,6 @@
    "kind": "writing",
    "order": 1040,
    "updatedAt": 1793666089282
-  },
-  "wc-technology-club-p1": {
-   "group": "Technology Club",
-   "part": "Part 1 · Word-level writing",
-   "title": "Trả lời tin nhắn ngắn",
-   "instr": "Trả lời mỗi tin nhắn bằng 1–5 từ. Nên xong trong khoảng 3 phút.",
-   "mins": 3,
-   "intro": "",
-   "audio": "",
-   "body": "CÂU HỎI: Where are you from?\nSỐ TỪ: 1-5\nBÀI MẪU: I'm from Vietnam, a beautiful country in Southeast Asia.\n\nCÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It's raining heavily today, so I prefer staying indoors.\n\nCÂU HỎI: What do you do in your free time?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually spend my free time watching films and listening to music to relax after working.\n\nCÂU HỎI: What is your first language?\nSỐ TỪ: 1-5\nBÀI MẪU: Vietnamese is my first language.\n\nCÂU HỎI: Who do you usually go to the movies with?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually go to the movies with my best friend because we have similar tastes in films.",
-   "skill": "writing",
-   "kind": "writing",
-   "order": 1041,
-   "updatedAt": 1793666089274
   },
   "wc-technology-club-p2": {
    "group": "Technology Club",
@@ -2070,11 +2042,11 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "body": "CÂU HỎI: What is your favourite colour?\nSỐ TỪ: 1-5\nBÀI MẪU: Red is my cup of tea because it looks powerful.\n\nCÂU HỎI: What is your favourite time of year?\nSỐ TỪ: 1-5\nBÀI MẪU: I'm keen on summer because I can travel with my friends and family.\n\nCÂU HỎI: What is the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily today, so I want to stay at home.\n\nCÂU HỎI: What is your favourite sport?\nSỐ TỪ: 1-5\nBÀI MẪU: I'm a big fan of football because it is exciting and energetic.\n\nCÂU HỎI: What do you usually do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: In my free time, I frequently chat with my friends and surf the internet in the evening.",
+   "body": "CÂU HỎI: What is your favourite colour?\nSỐ TỪ: 1-5\nBÀI MẪU: Red.\n\nCÂU HỎI: What is your favourite time of year?\nSỐ TỪ: 1-5\nBÀI MẪU: June.\n\nCÂU HỎI: What is the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily.\n\nCÂU HỎI: What is your favourite sport?\nSỐ TỪ: 1-5\nBÀI MẪU: Football.\n\nCÂU HỎI: What do you usually do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: I chat with friends.",
    "skill": "writing",
    "kind": "writing",
    "order": 1029,
-   "updatedAt": 1793666089274
+   "updatedAt": 1796687772651
   },
   "wc-television-club-p2": {
    "group": "Television Club",
@@ -2110,13 +2082,13 @@
    "title": "Viết 2 email",
    "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
    "mins": 30,
-   "intro": "",
+   "intro": "Email từ câu lạc bộ: \"Dear members, The club is planning to organise a conference to invite all members. The members come from different countries and have only communicated with each other online before. The club would like to get your suggestions on the venue of this conference and the activities held during the conference.\"",
    "audio": "",
    "body": "CÂU HỎI: Write to a friend about the club's conference\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm really excited about the Television Club's conference.\nI think it would be great to meet other members and make new friends there.\nI'm considering sending the manager some ideas about games and activities.\nWhat do you think?\nTalk soon,\nAnh\n\nCÂU HỎI: Write to the club manager about the conference venue and activities\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the venue and activities for the upcoming conference. I am very excited about this event, as members will finally be able to meet each other in person.\nI would like to suggest holding the conference in a large hall in the city centre. I believe this would be the most convenient choice because it is easy to reach by public transport and has enough space for everyone. However, renting a large hall in the city centre may be expensive.\nIf a large hall is unavailable, we could use a university lecture room, which is usually cheaper at the weekend. I also suggest organising group games and a quiz about popular TV programmes, so that members can get to know each other.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Anh Hao",
    "skill": "writing",
    "kind": "writing",
    "order": 1032,
-   "updatedAt": 1793666089278
+   "updatedAt": 1796687772651
   },
   "wc-walking-club-p1": {
    "group": "Walking Club",
@@ -2126,11 +2098,11 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "body": "CÂU HỎI: What is the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is quite sunny today.\n\nCÂU HỎI: What is your favorite time of the year?\nSỐ TỪ: 1-5\nBÀI MẪU: I really love summer.\n\nCÂU HỎI: What do you usually do in your free time?\nSỐ TỪ: 1-5\nBÀI MẪU: Walking and listening to music.\n\nCÂU HỎI: What is your favorite sport?\nSỐ TỪ: 1-5\nBÀI MẪU: My favorite sport is badminton.\n\nCÂU HỎI: What is one place you would like to visit in your country?\nSỐ TỪ: 1-5\nBÀI MẪU: I would love to visit Da Lat.",
+   "body": "CÂU HỎI: What is the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is quite sunny today.\n\nCÂU HỎI: What is your favorite time of the year?\nSỐ TỪ: 1-5\nBÀI MẪU: I really love summer.\n\nCÂU HỎI: What do you usually do in your free time?\nSỐ TỪ: 1-5\nBÀI MẪU: Walking and listening to music.\n\nCÂU HỎI: What is your favorite sport?\nSỐ TỪ: 1-5\nBÀI MẪU: My favorite sport is badminton.\n\nCÂU HỎI: What is one place you would like to visit in your country?\nSỐ TỪ: 1-5\nBÀI MẪU: Da Lat.",
    "skill": "writing",
    "kind": "writing",
    "order": 1070,
-   "updatedAt": 1793666089274
+   "updatedAt": 1796687772651
   },
   "wc-walking-club-p2": {
    "group": "Walking Club",
@@ -2166,13 +2138,13 @@
    "title": "Viết 2 email",
    "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
    "mins": 30,
-   "intro": "",
+   "intro": "Phiên bản 1 – Email từ câu lạc bộ: \"The Walking Club is planning to organize a two-week walking tour across several European countries. Some members have different opinions about this plan. Give your opinions or suggestions about this plan.\"\n\nPhiên bản 2 – Email từ câu lạc bộ: \"Many members of the Walking Club are not paying attention while walking because they use their phones on the road. The club wants members to give opinions and suggestions about this problem.\"",
    "audio": "",
    "body": "CÂU HỎI: Write to a friend about the two-week European walking tour plan\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Miha,\nI'm really excited about the idea of a European walking tour.\nI think two weeks is too long because we're busy with university classes.\nI'm considering suggesting a shorter domestic trip instead.\nWhat do you think?\nTalk soon,\nAnh Hao\n\nCÂU HỎI: Write to the club manager about the European walking tour plan\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the two-week European walking tour. I am very excited that the club is planning a trip abroad, but I have some concerns about this plan.\nI would like to suggest organising a shorter trip instead. I believe this would suit more members because many of us are busy with work and university classes and cannot take two weeks off. However, a trip to Europe is also very expensive for students on a tight budget.\nIf a short trip abroad is not possible, we could organise a two-day weekend walk in a nearby province. I also suggest planning the European tour for next year, so that members have enough time to save money and arrange their holidays.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Anh Hao\n\nCÂU HỎI: Write to a friend about members using phones while walking (safety issue)\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Tu,\nI'm really worried about members using their phones during our walks.\nI think it's extremely dangerous because they don't notice the traffic.\nI'm considering suggesting a strict rule to keep everyone safe.\nWhat do you think?\nTalk soon,\nAnh Hao\n\nCÂU HỎI: Write to the club manager about members using phones while walking (safety issue)\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about members using their phones during our walks. I am very concerned about this habit, as it is extremely dangerous on busy roads.\nI would like to suggest creating a clear club rule that phones may only be used during rest breaks. I believe this rule would work because walkers who look at their screens often fail to notice cars, bicycles and uneven paths. However, some members may need their phones for maps or emergencies.\nIf a strict rule is not possible, we could ask one leader in each group to carry a phone for maps and emergencies. I also suggest giving a short safety talk before each walk, so that everyone remembers to stay alert.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Anh Hao",
    "skill": "writing",
    "kind": "writing",
    "order": 1073,
-   "updatedAt": 1793666089282
+   "updatedAt": 1796687772651
   },
   "sp4n-01": {
    "skill": "speaking",
@@ -3634,13 +3606,13 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "updatedAt": 1793893420857,
+   "updatedAt": 1796687772651,
    "order": 3054,
    "group": "Đề thi thử 1",
    "part": "Part 1 · Word-level writing",
    "title": "Trả lời tin nhắn ngắn",
    "instr": "Trả lời mỗi tin nhắn bằng 1–5 từ. Nên xong trong khoảng 3 phút.",
-   "body": "CÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: The weather today is sunny and warm, which makes me feel relaxed.\nMẫu 2: It is sunny today.\n\nCÂU HỎI: How are you?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: I am doing well today, thank you for asking.\nMẫu 2: I am fine, thank you.\n\nCÂU HỎI: What's your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: I enjoy reading books and hiking in nature in my free time.\nMẫu 2: I enjoy listening to music.\n\nCÂU HỎI: How do you get to work?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: I get to work by driving my bike because it is more convenient for me.\nMẫu 2: I usually walk to work.\n\nCÂU HỎI: What do you like to do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: Mẫu 1: In the evening, I usually relax by reading a good book or listening to music.\nMẫu 2: I like listening to music.",
+   "body": "CÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is sunny today.\n\nCÂU HỎI: How are you?\nSỐ TỪ: 1-5\nBÀI MẪU: I am fine, thanks.\n\nCÂU HỎI: What's your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: Listening to music.\n\nCÂU HỎI: How do you get to work?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually walk.\n\nCÂU HỎI: What do you like to do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: Listening to music.",
    "skill": "writing",
    "kind": "writing"
   },
@@ -3690,13 +3662,13 @@
    "mins": 3,
    "intro": "",
    "audio": "",
-   "updatedAt": 1793893420857,
+   "updatedAt": 1796687772651,
    "order": 3062,
    "group": "Đề thi thử 2",
    "part": "Part 1 · Word-level writing",
    "title": "Trả lời tin nhắn ngắn",
    "instr": "Trả lời mỗi tin nhắn bằng 1–5 từ. Nên xong trong khoảng 3 phút.",
-   "body": "CÂU HỎI: Where are you from?\nSỐ TỪ: 1-5\nBÀI MẪU: I come from Vietnam.\n\nCÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily today. / It is quite hot and sunny today.\n\nCÂU HỎI: What do you do in your free time?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually listen to music.\n\nCÂU HỎI: What is your first language?\nSỐ TỪ: 1-5\nBÀI MẪU: My mother tongue is Vietnamese.\n\nCÂU HỎI: Who do you usually go to the movies with?\nSỐ TỪ: 1-5\nBÀI MẪU: I normally go with my girlfriend.\n\nCÂU HỎI: What food do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: I am really fond of Thai food because it is spicy and flavorful.\n\nCÂU HỎI: How often do you go for a walk?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually go for a walk in the park every evening after work.\n\nCÂU HỎI: What do you do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: In the evening, I often read books or listen to music to relax.\n\nCÂU HỎI: Where are you going to tomorrow?\nSỐ TỪ: 1-5\nBÀI MẪU: Tomorrow, I am going to attend a training workshop with my colleagues.",
+   "body": "CÂU HỎI: Where are you from?\nSỐ TỪ: 1-5\nBÀI MẪU: I come from Vietnam.\n\nCÂU HỎI: What's the weather like today?\nSỐ TỪ: 1-5\nBÀI MẪU: It is raining heavily.\n\nCÂU HỎI: What do you do in your free time?\nSỐ TỪ: 1-5\nBÀI MẪU: I usually listen to music.\n\nCÂU HỎI: What is your first language?\nSỐ TỪ: 1-5\nBÀI MẪU: My mother tongue is Vietnamese.\n\nCÂU HỎI: Who do you usually go to the movies with?\nSỐ TỪ: 1-5\nBÀI MẪU: With my friends.\n\nCÂU HỎI: What food do you like?\nSỐ TỪ: 1-5\nBÀI MẪU: Thai food.\n\nCÂU HỎI: How often do you go for a walk?\nSỐ TỪ: 1-5\nBÀI MẪU: Every evening.\n\nCÂU HỎI: What do you do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: I read books.\n\nCÂU HỎI: Where are you going to tomorrow?\nSỐ TỪ: 1-5\nBÀI MẪU: To a professional seminar.",
    "skill": "writing",
    "kind": "writing"
   },
@@ -3730,9 +3702,9 @@
   },
   "mk2-wc-language-club-p4": {
    "mins": 30,
-   "intro": "",
+   "intro": "Phiên bản 1 – Tình huống: \"You are taking an English course at the American Dream Center. After studying for 2 months, you find the course effective and useful (email cho bạn). You have registered for an English course at A Level Speaking Center but you can't arrange the time to attend it (email cho quản lý).\"\n\nPhiên bản 2 – Email từ câu lạc bộ: \"Dear members, The club will have a lecture soon. The club needs a guest speaker and a theme about learning languages. Write an email expressing your desire to be a speaker and give the topic of the talk.\"\n\nPhiên bản 3 – Email từ câu lạc bộ: \"Dear members, We're planning to add a new feature to our language club website and encourage everyone to learn a new language. Please share your suggestions on what features we should add to the website and tell us why learning a new language is important.\"",
    "audio": "",
-   "updatedAt": 1793893420859,
+   "updatedAt": 1796687772651,
    "order": 3068,
    "group": "Đề thi thử 2",
    "part": "Part 4 · Formal and informal writing",
@@ -6093,6 +6065,104 @@
    "title": "Ghép tiêu đề: Eating in China (Test 7)",
    "instr": "Chọn tiêu đề phù hợp cho mỗi đoạn (7 đoạn, 7 tiêu đề).",
    "body": "LỰA CHỌN: Regional variations | Effects of a changing diet | The influence of philosophy | The origins of chinese food | Changes in the Chinese diets | Cooking methods | The style of eating\nChinese culinary culture is like most other cultures in the world. It started with very basic hunting and gathering. Over time, society gradually developed, and with it, culinary culture developed. Gradually, cuisine became an art form and seemed to reach its peak in the 19th century. Although most Chinese people choose simple food with rice and vegetables, it is undeniable that Chinese culinary art has reached the level of exploiting the maximum flavor and each ingredient. = The origins of chinese food\nThe concept of yin and yang has a complex influence on Chinese cuisine. In fact, this concept also appears in many other areas of life. It can be understood that yin and yang are opposite elements that complement each other to achieve a certain balance. Sweet and sour, cold and hot are typical examples of this concept. Some foods can be classified into hot or cold groups, such as lemon is considered cold and onion is considered hot. Based on this concept, Chinese people choose suitable foods to maintain the balance of the body. = The influence of philosophy\nIn addition to the concept of yin and yang directly influencing the culinary culture, the Chinese also pay close attention to the availability of ingredients. Each region has its own ingredients, and this leads to differences in regional cooking styles. The coastal areas in the south of the country are famous for seafood dishes. In the north, the widespread cultivation of wheat has led to noodle dishes. The southwestern regions are famous for spicy soups, while some regions are famous for grilled meat. = Regional variations\nCooking methods are also regionally specific, in addition to the differences in food in these regions. However, there are some food techniques that are considered to be standard in Chinese culture. For example, vegetables are cut into small pieces and eaten with chopsticks. The Chinese have a long history of using chopsticks. The Chinese also often leave fish and meat with bones. According to them, this makes the food more delicious. Steaming is a very popular form of cooking. In addition, frying food with cooking oil is also commonly used. = Cooking methods\nThe most common way for Chinese people to eat is street food. It is very common to see stalls selling all kinds of food on both sides of the road. This has become a part of the food culture. For large dining events, the food is often placed in the middle of the table so that guests can try different dishes. The meal is served with tea and sometimes rice wine from the local area. = The style of eating\nThere are signs that Chinese food culture and eating habits are changing. Chinese people now consume a wide variety of foods from many different countries. People in cities also prefer fast and convenient foods. In addition, some traditional products such as milk are consumed less by Chinese people than in the past. = Changes in the Chinese diets\nThe change in Chinese eating habits has a global impact. Due to its huge population, the food demand of the Chinese market will directly affect domestic and international food production. The change in diet leads to problems such as the increase in related diseases that a large economy like China is prone to. Therefore, achieving a balance like the yin-yang philosophy in Chinese culinary culture is clearly a big challenge. = Effects of a changing diet"
+  },
+  "wc-museum-club-p2": {
+   "mins": 7,
+   "intro": "",
+   "audio": "",
+   "updatedAt": 1796687772651,
+   "order": 1090,
+   "skill": "writing",
+   "kind": "writing",
+   "group": "Museum Club",
+   "part": "Part 2 · Short text writing",
+   "title": "Viết đoạn ngắn",
+   "instr": "Trả lời bằng câu hoàn chỉnh, 20–30 từ. Nên làm trong khoảng 7 phút.",
+   "body": "CÂU HỎI: Tell us about the last time you went to a museum.\nSỐ TỪ: 20-30\nBÀI MẪU: The last time I went to a museum was last Sunday. I went because I needed materials for a group project. Also, my friends came with me."
+  },
+  "wc-museum-club-p3": {
+   "mins": 10,
+   "intro": "",
+   "audio": "",
+   "updatedAt": 1796687772651,
+   "order": 1091,
+   "skill": "writing",
+   "kind": "writing",
+   "group": "Museum Club",
+   "part": "Part 3 · Three written responses",
+   "title": "Trả lời nhóm chat",
+   "instr": "Trả lời các thành viên trong nhóm chat, mỗi câu 30–40 từ. Nên làm trong khoảng 10 phút.",
+   "body": "CÂU HỎI: Tell me about a museum you visited when you were a child.\nSỐ TỪ: 30-40\nBÀI MẪU: Hi! When I was six, my dad took me to a dinosaur museum in the city centre. I loved it because dinosaurs were my favourite animals. I also watched an interesting documentary about the T-rex there.\n\nCÂU HỎI: Do you prefer history museums or sports museums? Why?\nSỐ TỪ: 30-40\nBÀI MẪU: Hi! I prefer history museums to sports museums. I like them because I am interested in the kings of the past. I also visit local history museums to learn about the dynasties of my country.\n\nCÂU HỎI: A lot of museums use technology screens and videos in their exhibitions. Why are they so successful?\nSỐ TỪ: 30-40\nBÀI MẪU: Hi! I think technology makes exhibitions much more interesting. I believe this because videos make information vivid and realistic. For example, many young visitors prefer watching short videos to reading long texts on the walls."
+  },
+  "wc-museum-club-p4": {
+   "mins": 30,
+   "intro": "Email từ câu lạc bộ: \"Dear members, From next year, all museums will charge an entrance fee. Some people think that if they have to pay a fee, they will stop going. Please give us your opinion and tell us what effects this may have.\"",
+   "audio": "",
+   "updatedAt": 1796687772651,
+   "order": 1092,
+   "skill": "writing",
+   "kind": "writing",
+   "group": "Museum Club",
+   "part": "Part 4 · Formal and informal writing",
+   "title": "Viết 2 email",
+   "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
+   "body": "CÂU HỎI: Write an email to your friend, who is also a member of the club. Write about your feelings and your opinion.\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm really disappointed about the new museum entrance fee.\nI think many students and families will stop visiting museums because tickets will cost too much.\nI'm considering suggesting free entry for students.\nWhat do you think?\nHugs,\nAnh\n\nCÂU HỎI: Write an email to the club manager. Write about your feelings, the possible effects and your suggestions.\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the plan to charge an entrance fee at all museums from next year. I am rather concerned that many people may stop visiting museums because of this change.\nI would like to suggest keeping entry free and earning money in other ways. I believe a souvenir shop and a small café inside the museum could bring in extra income. However, these services may not cover all the costs of running a museum.\nIf free entry is not possible, we could charge a low fee and offer free days for students and older people. I also suggest asking visitors for voluntary donations, so that everyone can pay what they can afford.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Quoc Anh"
+  },
+  "wc-food-club-p1": {
+   "mins": 3,
+   "intro": "",
+   "audio": "",
+   "updatedAt": 1796687772651,
+   "order": 1093,
+   "skill": "writing",
+   "kind": "writing",
+   "group": "Food Club",
+   "part": "Part 1 · Word-level writing",
+   "title": "Trả lời tin nhắn ngắn",
+   "instr": "Trả lời mỗi tin nhắn bằng 1–5 từ. Nên xong trong khoảng 3 phút.",
+   "body": "CÂU HỎI: What do you like to do in the evening?\nSỐ TỪ: 1-5\nBÀI MẪU: I cook dinner.\n\nCÂU HỎI: What's your hobby?\nSỐ TỪ: 1-5\nBÀI MẪU: Listening to music.\n\nCÂU HỎI: What sport do you love?\nSỐ TỪ: 1-5\nBÀI MẪU: Soccer.\n\nCÂU HỎI: What is your favourite time of year?\nSỐ TỪ: 1-5\nBÀI MẪU: Summer.\n\nCÂU HỎI: Where do you like to go at weekends?\nSỐ TỪ: 1-5\nBÀI MẪU: The church near my house."
+  },
+  "wc-food-club-p2": {
+   "mins": 7,
+   "intro": "",
+   "audio": "",
+   "updatedAt": 1796687772651,
+   "order": 1094,
+   "skill": "writing",
+   "kind": "writing",
+   "group": "Food Club",
+   "part": "Part 2 · Short text writing",
+   "title": "Viết đoạn ngắn",
+   "instr": "Trả lời bằng câu hoàn chỉnh, 20–30 từ. Nên làm trong khoảng 7 phút.",
+   "body": "CÂU HỎI: When was the last time you ate out, and where did you eat?\nSỐ TỪ: 20-30\nBÀI MẪU: The last time I ate out was last Thursday. I went out because it was my friend's birthday. Also, we chose an Indian restaurant near my house."
+  },
+  "wc-food-club-p3": {
+   "mins": 10,
+   "intro": "",
+   "audio": "",
+   "updatedAt": 1796687772651,
+   "order": 1095,
+   "skill": "writing",
+   "kind": "writing",
+   "group": "Food Club",
+   "part": "Part 3 · Three written responses",
+   "title": "Trả lời nhóm chat",
+   "instr": "Trả lời các thành viên trong nhóm chat, mỗi câu 30–40 từ. Nên làm trong khoảng 10 phút.",
+   "body": "CÂU HỎI: Kelly had the most amazing meal of her life. Tell me about the most memorable meal of your life.\nSỐ TỪ: 30-40\nBÀI MẪU: Hi! My most memorable meal was a dinner with an old friend last Monday. It was special because we had not met for ten years. I also remember that we ordered the dishes we used to eat as children.\n\nCÂU HỎI: Some people like to eat out with friends. Do you like eating out or eating at home?\nSỐ TỪ: 30-40\nBÀI MẪU: Hi! I prefer eating out with my friends. I like it because we do not have to cook or clean. I also think we have more time to talk and relax together in a restaurant.\n\nCÂU HỎI: Nowadays, people have too many unhealthy food choices. Should there be a tax on fast food to improve this situation? Why?\nSỐ TỪ: 30-40\nBÀI MẪU: Hi! Yes, I agree that there should be a tax on fast food. I think so because higher prices will make people choose healthier food. I also believe the money could pay for public health programmes."
+  },
+  "wc-food-club-p4": {
+   "mins": 30,
+   "intro": "Email từ câu lạc bộ: \"Dear members, The club is going to organise a meeting and invite a famous chef. We hope many people can take part. What topic should the chef talk about, and what kind of meal should he share?\"",
+   "audio": "",
+   "updatedAt": 1796687772651,
+   "order": 1096,
+   "skill": "writing",
+   "kind": "writing",
+   "group": "Food Club",
+   "part": "Part 4 · Formal and informal writing",
+   "title": "Viết 2 email",
+   "instr": "Email cho bạn khoảng 50 từ (thân mật) và email cho quản lý 120–150 từ (trang trọng). Khoảng 30 phút.",
+   "body": "CÂU HỎI: Write an email to your friend, who is also a member of the club. Write about your feelings and your ideas.\nSỐ TỪ: 40-50\nBÀI MẪU: Hi Ngan,\nI'm really excited about the club's meeting with a famous chef.\nI think he should teach young people how to cook healthy meals.\nI'm considering suggesting a sushi workshop at the end too.\nWhat do you think?\nHugs,\nAnh\n\nCÂU HỎI: Write an email to the club manager. Write about your feelings and suggest a topic and a meal for the chef.\nSỐ TỪ: 120-150\nBÀI MẪU: Dear Sir or Madam,\nI am writing to share my thoughts about the club's plan to invite a famous chef to our next meeting. I am very pleased that all members will have the chance to attend.\nI would like to suggest that the chef talks about how young people can cook healthy meals for themselves. I believe this topic is useful because many young people live far from their families. However, some members may already be experienced cooks.\nIf this topic is not possible, we could ask the chef to show us how to make sushi, which is quite difficult to prepare. I also suggest letting members taste the dishes at the end, so that the meeting is more enjoyable.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Quoc Anh"
   }
  },
  "removed": [
@@ -6107,6 +6177,8 @@
   "r4b2-1",
   "r4n-1",
   "r5t-1",
-  "r5t-3"
+  "r5t-3",
+  "wc-photography-club-p1",
+  "wc-technology-club-p1"
  ]
 }
