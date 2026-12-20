@@ -750,14 +750,13 @@ function sayBtn(t){return canSpeak?`<button class="say" data-say="${esc(t)}" ari
 
 /* ===== Học nhanh: lặp lại ngắt quãng ===== */
 const SRS_GAP=[0,1,2,4,7,15,30];
-function today(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*6e4)/864e5);}
+function srsDay(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*6e4)/864e5);}
 function srsOf(en){S.srs=S.srs||{};return S.srs[en];}
 function deckWords(){const l=allWords();return fc.deck==='all'?l:l.filter(w=>w.topic===fc.deck);}
-function srsCount(){const t=today();let due=0,nw=0,learnt=0;deckWords().forEach(w=>{const r=srsOf(w.en);if(!r)nw++;else if(r.due<=t)due++;else learnt++;});return {due,nw,learnt};}
+function srsCount(){const t=srsDay();let due=0,nw=0,learnt=0;deckWords().forEach(w=>{const r=srsOf(w.en);if(!r)nw++;else if(r.due<=t)due++;else learnt++;});return {due,nw,learnt};}
 function srsLine(){const c=srsCount();return `<span class="dim" style="font-size:14px">Cần ôn hôm nay: <b>${c.due}</b> · Từ mới: <b>${c.nw}</b> · Đang nhớ: <b>${c.learnt}</b></span>`;}
 function canType(w){return !/[…\/]/.test(w.en)&&w.en.length<=28;}
-function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-function startQuiz(){const t=today();const ws=deckWords();
+function startQuiz(){const t=srsDay();const ws=deckWords();
   const due=shuffle(ws.filter(w=>{const r=srsOf(w.en);return r&&r.due<=t;}));const nw=ws.filter(w=>!srsOf(w.en));
   const pick=due.concat(nw).slice(0,10);
   qz={total:pick.length,done:0,ok:0,miss:{},queue:pick.map(w=>({w,step:0})),cur:null,ans:null};nextQ();}
@@ -766,13 +765,13 @@ function makeQ(item){const w=item.w;const ok=x=>x.en!==w.en&&x.vi!==w.vi;let poo
   if(canType(w))return {type:'type',prompt:w.vi,sub:w.ex?w.ex.replace(new RegExp(w.en.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'ig'),'_____'):'',ask:'Gõ từ tiếng Anh',right:w.en};
   return {type:'mc',prompt:w.vi,sub:'',ask:'Chọn từ tiếng Anh đúng',opts:shuffle([w.en,...pool.map(x=>x.en)]),right:w.en};}
 function nextQ(){if(!qz)return;const it=qz.queue.shift();if(!it){qz.cur=null;return;}qz.cur={item:it,q:makeQ(it)};qz.ans=null;}
-function norm(x){return x.toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9' -]/g,'').replace(/\s+/g,' ').trim();}
-function answerQ(v){if(!qz||!qz.cur||qz.ans)return;const {item,q}=qz.cur;const ok=q.type==='type'?norm(v)===norm(q.right):v===q.right;
+function qnorm(x){return x.toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9' -]/g,'').replace(/\s+/g,' ').trim();}
+function answerQ(v){if(!qz||!qz.cur||qz.ans)return;const {item,q}=qz.cur;const ok=q.type==='type'?qnorm(v)===qnorm(q.right):v===q.right;
   qz.ans={ok,v};markDay();const w=item.w;
   if(!ok){qz.miss[w.en]=true;item.step=0;qz.queue.splice(Math.min(3,qz.queue.length),0,item);}
   else if(item.step===0){item.step=1;qz.queue.splice(Math.min(2,qz.queue.length),0,item);}
   else{qz.done++;S.srs=S.srs||{};const r=S.srs[w.en]||{box:0};
-    r.box=qz.miss[w.en]?1:Math.min(r.box+1,SRS_GAP.length-1);r.due=today()+SRS_GAP[r.box];S.srs[w.en]=r;
+    r.box=qz.miss[w.en]?1:Math.min(r.box+1,SRS_GAP.length-1);r.due=srsDay()+SRS_GAP[r.box];S.srs[w.en]=r;
     if(r.box>=3)S.known[w.en]=true;if(!qz.miss[w.en])qz.ok++;save();}}
 function quickHtml(){
   if(!qz)return `<section class="panel" style="display:grid;gap:10px"><div class="h2">⚡ Học nhanh mỗi lượt 10 từ</div>
