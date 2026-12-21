@@ -742,8 +742,8 @@ function speakSteps(p){if(p.prep)return [{label:'Chuẩn bị (được ghi chú
   return p.qs.map((q,i)=>({label:'Câu '+(i+1),secs:q.t,q:q.q,say:q.q}));}
 
 function allWords(){return CONTENT.vocab.flatMap(t=>t.words.map(w=>({en:w[0],ipa:w[1],vi:w[2],ex:w[3],exVi:w[4],topic:t.id})))}
-function deckGroupOf(t){const m=t.title.match(/^(Writing|Speaking P4|Speaking P2–3) · /);if(m)return {'Writing':'Từ vựng theo đề Writing (câu lạc bộ)','Speaking P4':'Từ vựng theo đề Speaking Part 4','Speaking P2–3':'Từ vựng theo đề Speaking Part 2–3'}[m[1]];return t.title.startsWith('★')?'★ Chủ đề chung':'Bộ từ vựng cũ';}
-function deckLabel(x){return x.replace(/^(Writing|Speaking P4|Speaking P2–3) · /,'');}
+function deckGroupOf(t){const m=t.title.match(/^(Ghép email|Writing|Speaking P4|Speaking P2–3) · /);if(m)return {'Ghép email':'✍️ Writing: lắp ghép email (học theo bước)','Writing':'Từ vựng theo đề Writing (câu lạc bộ)','Speaking P4':'Từ vựng theo đề Speaking Part 4','Speaking P2–3':'Từ vựng theo đề Speaking Part 2–3'}[m[1]];return t.title.startsWith('★')?'★ Chủ đề chung':'Bộ từ vựng cũ';}
+function deckLabel(x){return x.replace(/^(Ghép email|Writing|Speaking P4|Speaking P2–3) · /,'');}
 function deckGroups(){const g=new Map();CONTENT.vocab.forEach(t=>{const k=deckGroupOf(t);if(!g.has(k))g.set(k,[]);g.get(k).push(t);});return [...g.entries()];}
 function buildDeck(){let l=allWords();if(fc.deck!=='all')l=l.filter(w=>w.topic===fc.deck);if(fc.onlyNew)l=l.filter(w=>!S.known[w.en]);fc.list=l;if(fc.i>=l.length)fc.i=0;}
 function sayBtn(t){return canSpeak?`<button class="say" data-say="${esc(t)}" aria-label="Nghe phát âm ${esc(t)}">${ICON_SAY}</button>`:''}
@@ -799,7 +799,7 @@ function renderFlash(){
     ${fc.mode==='flip'?`<label class="chk"><input type="checkbox" id="onlynew" ${fc.onlyNew?'checked':''}> Chỉ từ chưa nhớ</label>`:''}</section>
   <section class="deckbar" role="tablist" aria-label="Cách học"><button class="btn small ${fc.mode==='flip'?'primary':''}" data-fcmode="flip">Lật thẻ</button><button class="btn small ${fc.mode==='quick'?'primary':''}" data-fcmode="quick">⚡ Học nhanh</button>${srsLine()}</section>
   ${fc.mode==='quick'?quickHtml():`<section class="cardzone">${w?`<div class="counter">Thẻ ${fc.i+1}/${fc.list.length}${S.known[w.en]?' · đã nhớ':''}</div>
-    <div class="card" id="card" role="button" tabindex="0" aria-label="Lật thẻ">${fc.flip?`<div><div class="vi">${esc(w.vi)}</div>${w.ex?`<div style="margin-top:12px">${esc(w.ex)}</div>`:''}<div style="color:var(--muted);font-size:14px">${esc(w.exVi)}</div><div class="hint">Chạm để xem lại từ</div></div>`:`<div><div class="big">${esc(w.en)}</div><div class="ipa" style="font-size:18px">${esc(w.ipa)}</div><div class="hint">Chạm để xem nghĩa</div></div>`}</div>
+    <div class="card" id="card" role="button" tabindex="0" aria-label="Lật thẻ">${fc.flip?`<div><div class="vi">${esc(w.vi)}</div>${w.ex?`<div style="margin-top:12px">${esc(w.ex)}</div>`:''}<div style="color:var(--muted);font-size:14px">${esc(w.exVi)}</div><div class="hint">Chạm để xem lại từ</div></div>`:`<div><div class="big" style="${w.en.length>40?'font-size:24px':w.en.length>22?'font-size:30px':''}">${esc(w.en)}</div>${w.ipa?`<div class="ipa" style="font-size:18px">${esc(w.ipa)}</div>`:''}<div class="hint">Chạm để xem nghĩa</div></div>`}</div>
     <div class="row" style="justify-content:center">${sayBtn(w.en)}<button class="btn no" data-fc="no">Chưa nhớ</button><button class="btn yes" data-fc="yes">Đã nhớ</button></div>`
     :`<div class="empty">Bạn đã nhớ hết các từ trong chủ đề này. Bỏ chọn "Chỉ từ chưa nhớ" để ôn lại.</div>`}</section>`}`
   :`<div class="empty"><div>Chưa có bộ từ vựng nào.</div>${isAdmin?'<button class="btn primary" data-new="vocab">Thêm bộ từ vựng</button>':''}</div>`}`;
